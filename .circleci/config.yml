@@ -13,6 +13,9 @@ jobs:
     docker:
       - image: cimg/ruby:<< pipeline.parameters.ruby-version >>
     steps:
+      - add_ssh_keys:
+          fingerprints:
+            - "SHA256:aDc8bUMX0DQjiLoZHvbTsMaKCZTfo5myrXIIJsXVOgI"
       - checkout
       - run:
           name: Install
