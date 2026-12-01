@@ -15,7 +15,7 @@ jobs:
     steps:
       - add_ssh_keys:
           fingerprints:
-            - "SHA256:aDc8bUMX0DQjiLoZHvbTsMaKCZTfo5myrXIIJsXVOgI"
+            - "SHA256:N1WMlg3YIj6trU2mkUDjwhivVGdTgzqVBt7OuQ1WgT0"
       - checkout
       - run:
           name: Install
